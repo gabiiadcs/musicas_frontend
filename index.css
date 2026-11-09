@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #EFECE6;
+    color: #2B2B2B;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #8C2520;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #8C2520;
+    text-transform: uppercase;
+}
+
+.btn-link {
+    background-color: #8C2520;
+    color: #EFECE6;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-link:hover {
+    background-color: #6A1B17;
+}
+
+#listaMusicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.musica {
+    background-color: #E5E0D8;
+    border: 1px solid #D1C9BE;
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.musica h2 {
+    font-size: 1.5rem;
+    color: #1A1A1A;
+    margin-bottom: 8px;
+}
+
+.musica .artista {
+    font-size: 1.1rem;
+    color: #8C2520;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.musica .detalhes {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.acoes {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.acoes .editar {
+    display: inline-block;
+    text-align: center;
+    background-color: transparent;
+    color: #2B2B2B;
+    border: 1px solid #2B2B2B;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    flex: 1;
+    transition: all 0.2s ease;
+}
+
+.acoes .editar:hover {
+    background-color: #2B2B2B;
+    color: #EFECE6;
+}
+
+.acoes .apagar {
+    background-color: transparent;
+    color: #8C2520;
+    border: 1px solid #8C2520;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+    transition: all 0.2s ease;
+}
+
+.acoes .apagar:hover {
+    background-color: #8C2520;
+    color: #EFECE6;
+}
