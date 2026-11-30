@@ -34,7 +34,7 @@ async function salvarAlteracoes() {
         inputAno.value === "" ||
         inputDuracao.value === ""
     ) {
-        alert("Preencha todos os campos!")
+        alert("Preencha todos os campos! ")
         return
     }
 
