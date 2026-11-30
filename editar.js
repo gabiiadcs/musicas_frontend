@@ -1,4 +1,4 @@
-const urlBackend = "https://musicasbackend-eta.vercel.app"
+const urlBackend = "https://musicas-backend-bn6v.vercel.app"
 
 const parametros = new URLSearchParams(window.location.search)
 const id = parametros.get("id")
